@@ -1,0 +1,576 @@
+{
+  "summary": {
+    "total_transactions": 500,
+    "clean_transactions": 421,
+    "flagged_transactions": 79,
+    "total_anomalies": 79,
+    "by_type": {
+      "STATUS_MISMATCH": 24,
+      "AMOUNT_MISMATCH": 16,
+      "NULL_TIMESTAMP": 14,
+      "MISSING_ORDER_RECORD": 11,
+      "DUPLICATE_PAYMENT": 7,
+      "MISSING_PAYMENT_RECORD": 7
+    },
+    "by_severity": {
+      "HIGH": 41,
+      "MEDIUM": 24,
+      "LOW": 14
+    }
+  },
+  "anomalies": [
+    {
+      "transaction_id": "TXN-100040",
+      "order_id": "ORD-200040",
+      "anomaly_type": "DUPLICATE_PAYMENT",
+      "severity": "HIGH",
+      "detail": "Transaction captured 2 times by payment gateway (possible double charge)."
+    },
+    {
+      "transaction_id": "TXN-100141",
+      "order_id": "ORD-200141",
+      "anomaly_type": "DUPLICATE_PAYMENT",
+      "severity": "HIGH",
+      "detail": "Transaction captured 2 times by payment gateway (possible double charge)."
+    },
+    {
+      "transaction_id": "TXN-100365",
+      "order_id": "ORD-200365",
+      "anomaly_type": "DUPLICATE_PAYMENT",
+      "severity": "HIGH",
+      "detail": "Transaction captured 2 times by payment gateway (possible double charge)."
+    },
+    {
+      "transaction_id": "TXN-100385",
+      "order_id": "ORD-200385",
+      "anomaly_type": "DUPLICATE_PAYMENT",
+      "severity": "HIGH",
+      "detail": "Transaction captured 2 times by payment gateway (possible double charge)."
+    },
+    {
+      "transaction_id": "TXN-100396",
+      "order_id": "ORD-200396",
+      "anomaly_type": "DUPLICATE_PAYMENT",
+      "severity": "HIGH",
+      "detail": "Transaction captured 2 times by payment gateway (possible double charge)."
+    },
+    {
+      "transaction_id": "TXN-100417",
+      "order_id": "ORD-200417",
+      "anomaly_type": "DUPLICATE_PAYMENT",
+      "severity": "HIGH",
+      "detail": "Transaction captured 2 times by payment gateway (possible double charge)."
+    },
+    {
+      "transaction_id": "TXN-100425",
+      "order_id": "ORD-200425",
+      "anomaly_type": "DUPLICATE_PAYMENT",
+      "severity": "HIGH",
+      "detail": "Transaction captured 2 times by payment gateway (possible double charge)."
+    },
+    {
+      "transaction_id": "TXN-100009",
+      "order_id": "ORD-200009",
+      "anomaly_type": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "detail": "Amount mismatch across sources: web=\u20b91299.00, payment=\u20b91299.00, order=\u20b90.00"
+    },
+    {
+      "transaction_id": "TXN-100016",
+      "order_id": "ORD-200016",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'PENDING' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100019",
+      "order_id": "ORD-200019",
+      "anomaly_type": "MISSING_ORDER_RECORD",
+      "severity": "HIGH",
+      "detail": "Payment/checkout exists but no internal order record found (customer may have been charged with nothing shipped)."
+    },
+    {
+      "transaction_id": "TXN-100021",
+      "order_id": "ORD-200021",
+      "anomaly_type": "NULL_TIMESTAMP",
+      "severity": "LOW",
+      "detail": "Payment record has a null/missing timestamp."
+    },
+    {
+      "transaction_id": "TXN-100024",
+      "order_id": "ORD-200024",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'PENDING' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100027",
+      "order_id": "ORD-200027",
+      "anomaly_type": "MISSING_PAYMENT_RECORD",
+      "severity": "HIGH",
+      "detail": "Order checkout logged on frontend but no matching payment gateway record found (possible dropped webhook)."
+    },
+    {
+      "transaction_id": "TXN-100028",
+      "order_id": "ORD-200028",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'FAILED' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100030",
+      "order_id": "ORD-200030",
+      "anomaly_type": "NULL_TIMESTAMP",
+      "severity": "LOW",
+      "detail": "Payment record has a null/missing timestamp."
+    },
+    {
+      "transaction_id": "TXN-100031",
+      "order_id": "ORD-200031",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'PENDING' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100037",
+      "order_id": "ORD-200037",
+      "anomaly_type": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "detail": "Amount mismatch across sources: web=\u20b93499.00, payment=\u20b93499.00, order=\u20b90.00"
+    },
+    {
+      "transaction_id": "TXN-100043",
+      "order_id": "ORD-200043",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'FAILED' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100061",
+      "order_id": "ORD-200061",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'FAILED' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100075",
+      "order_id": "ORD-200075",
+      "anomaly_type": "NULL_TIMESTAMP",
+      "severity": "LOW",
+      "detail": "Payment record has a null/missing timestamp."
+    },
+    {
+      "transaction_id": "TXN-100092",
+      "order_id": "ORD-200092",
+      "anomaly_type": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "detail": "Amount mismatch across sources: web=\u20b96998.00, payment=\u20b96998.00, order=\u20b90.00"
+    },
+    {
+      "transaction_id": "TXN-100105",
+      "order_id": "ORD-200105",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'PENDING' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100112",
+      "order_id": "ORD-200112",
+      "anomaly_type": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "detail": "Amount mismatch across sources: web=\u20b920997.00, payment=\u20b920997.00, order=\u20b90.00"
+    },
+    {
+      "transaction_id": "TXN-100123",
+      "order_id": "ORD-200123",
+      "anomaly_type": "MISSING_ORDER_RECORD",
+      "severity": "HIGH",
+      "detail": "Payment/checkout exists but no internal order record found (customer may have been charged with nothing shipped)."
+    },
+    {
+      "transaction_id": "TXN-100151",
+      "order_id": "ORD-200151",
+      "anomaly_type": "NULL_TIMESTAMP",
+      "severity": "LOW",
+      "detail": "Payment record has a null/missing timestamp."
+    },
+    {
+      "transaction_id": "TXN-100155",
+      "order_id": "ORD-200155",
+      "anomaly_type": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "detail": "Amount mismatch across sources: web=\u20b97797.00, payment=\u20b97797.00, order=\u20b90.00"
+    },
+    {
+      "transaction_id": "TXN-100156",
+      "order_id": "ORD-200156",
+      "anomaly_type": "NULL_TIMESTAMP",
+      "severity": "LOW",
+      "detail": "Payment record has a null/missing timestamp."
+    },
+    {
+      "transaction_id": "TXN-100157",
+      "order_id": "ORD-200157",
+      "anomaly_type": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "detail": "Amount mismatch across sources: web=\u20b96999.00, payment=\u20b96999.00, order=\u20b90.00"
+    },
+    {
+      "transaction_id": "TXN-100173",
+      "order_id": "ORD-200173",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'FAILED' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100177",
+      "order_id": "ORD-200177",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'PENDING' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100179",
+      "order_id": "ORD-200179",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'FAILED' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100182",
+      "order_id": "ORD-200182",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'FAILED' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100184",
+      "order_id": "ORD-200184",
+      "anomaly_type": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "detail": "Amount mismatch across sources: web=\u20b9799.00, payment=\u20b9799.00, order=\u20b90.00"
+    },
+    {
+      "transaction_id": "TXN-100185",
+      "order_id": "ORD-200185",
+      "anomaly_type": "NULL_TIMESTAMP",
+      "severity": "LOW",
+      "detail": "Payment record has a null/missing timestamp."
+    },
+    {
+      "transaction_id": "TXN-100188",
+      "order_id": "ORD-200188",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'FAILED' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100192",
+      "order_id": "ORD-200192",
+      "anomaly_type": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "detail": "Amount mismatch across sources: web=\u20b920997.00, payment=\u20b920997.00, order=\u20b90.00"
+    },
+    {
+      "transaction_id": "TXN-100221",
+      "order_id": "ORD-200221",
+      "anomaly_type": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "detail": "Amount mismatch across sources: web=\u20b91299.00, payment=\u20b91299.00, order=\u20b90.00"
+    },
+    {
+      "transaction_id": "TXN-100224",
+      "order_id": "ORD-200224",
+      "anomaly_type": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "detail": "Amount mismatch across sources: web=\u20b93897.00, payment=\u20b93897.00, order=\u20b90.00"
+    },
+    {
+      "transaction_id": "TXN-100232",
+      "order_id": "ORD-200232",
+      "anomaly_type": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "detail": "Amount mismatch across sources: web=\u20b92599.00, payment=\u20b92599.00, order=\u20b90.00"
+    },
+    {
+      "transaction_id": "TXN-100233",
+      "order_id": "ORD-200233",
+      "anomaly_type": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "detail": "Amount mismatch across sources: web=\u20b91598.00, payment=\u20b91598.00, order=\u20b90.00"
+    },
+    {
+      "transaction_id": "TXN-100248",
+      "order_id": "ORD-200248",
+      "anomaly_type": "MISSING_ORDER_RECORD",
+      "severity": "HIGH",
+      "detail": "Payment/checkout exists but no internal order record found (customer may have been charged with nothing shipped)."
+    },
+    {
+      "transaction_id": "TXN-100256",
+      "order_id": "ORD-200256",
+      "anomaly_type": "NULL_TIMESTAMP",
+      "severity": "LOW",
+      "detail": "Payment record has a null/missing timestamp."
+    },
+    {
+      "transaction_id": "TXN-100257",
+      "order_id": "ORD-200257",
+      "anomaly_type": "MISSING_PAYMENT_RECORD",
+      "severity": "HIGH",
+      "detail": "Order checkout logged on frontend but no matching payment gateway record found (possible dropped webhook)."
+    },
+    {
+      "transaction_id": "TXN-100263",
+      "order_id": "ORD-200263",
+      "anomaly_type": "MISSING_ORDER_RECORD",
+      "severity": "HIGH",
+      "detail": "Payment/checkout exists but no internal order record found (customer may have been charged with nothing shipped)."
+    },
+    {
+      "transaction_id": "TXN-100265",
+      "order_id": "ORD-200265",
+      "anomaly_type": "MISSING_ORDER_RECORD",
+      "severity": "HIGH",
+      "detail": "Payment/checkout exists but no internal order record found (customer may have been charged with nothing shipped)."
+    },
+    {
+      "transaction_id": "TXN-100273",
+      "order_id": "ORD-200273",
+      "anomaly_type": "NULL_TIMESTAMP",
+      "severity": "LOW",
+      "detail": "Payment record has a null/missing timestamp."
+    },
+    {
+      "transaction_id": "TXN-100277",
+      "order_id": "ORD-200277",
+      "anomaly_type": "NULL_TIMESTAMP",
+      "severity": "LOW",
+      "detail": "Payment record has a null/missing timestamp."
+    },
+    {
+      "transaction_id": "TXN-100278",
+      "order_id": "ORD-200278",
+      "anomaly_type": "NULL_TIMESTAMP",
+      "severity": "LOW",
+      "detail": "Payment record has a null/missing timestamp."
+    },
+    {
+      "transaction_id": "TXN-100281",
+      "order_id": "ORD-200281",
+      "anomaly_type": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "detail": "Amount mismatch across sources: web=\u20b97797.00, payment=\u20b97797.00, order=\u20b90.00"
+    },
+    {
+      "transaction_id": "TXN-100284",
+      "order_id": "ORD-200284",
+      "anomaly_type": "MISSING_ORDER_RECORD",
+      "severity": "HIGH",
+      "detail": "Payment/checkout exists but no internal order record found (customer may have been charged with nothing shipped)."
+    },
+    {
+      "transaction_id": "TXN-100289",
+      "order_id": "ORD-200289",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'PENDING' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100305",
+      "order_id": "ORD-200305",
+      "anomaly_type": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "detail": "Amount mismatch across sources: web=\u20b97797.00, payment=\u20b97797.00, order=\u20b90.00"
+    },
+    {
+      "transaction_id": "TXN-100311",
+      "order_id": "ORD-200311",
+      "anomaly_type": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "detail": "Amount mismatch across sources: web=\u20b920997.00, payment=\u20b920997.00, order=\u20b90.00"
+    },
+    {
+      "transaction_id": "TXN-100314",
+      "order_id": "ORD-200314",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'FAILED' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100325",
+      "order_id": "ORD-200325",
+      "anomaly_type": "MISSING_PAYMENT_RECORD",
+      "severity": "HIGH",
+      "detail": "Order checkout logged on frontend but no matching payment gateway record found (possible dropped webhook)."
+    },
+    {
+      "transaction_id": "TXN-100361",
+      "order_id": "ORD-200361",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'FAILED' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100362",
+      "order_id": "ORD-200362",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'FAILED' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100367",
+      "order_id": "ORD-200367",
+      "anomaly_type": "NULL_TIMESTAMP",
+      "severity": "LOW",
+      "detail": "Payment record has a null/missing timestamp."
+    },
+    {
+      "transaction_id": "TXN-100370",
+      "order_id": "ORD-200370",
+      "anomaly_type": "MISSING_PAYMENT_RECORD",
+      "severity": "HIGH",
+      "detail": "Order checkout logged on frontend but no matching payment gateway record found (possible dropped webhook)."
+    },
+    {
+      "transaction_id": "TXN-100371",
+      "order_id": "ORD-200371",
+      "anomaly_type": "MISSING_PAYMENT_RECORD",
+      "severity": "HIGH",
+      "detail": "Order checkout logged on frontend but no matching payment gateway record found (possible dropped webhook)."
+    },
+    {
+      "transaction_id": "TXN-100375",
+      "order_id": "ORD-200375",
+      "anomaly_type": "MISSING_PAYMENT_RECORD",
+      "severity": "HIGH",
+      "detail": "Order checkout logged on frontend but no matching payment gateway record found (possible dropped webhook)."
+    },
+    {
+      "transaction_id": "TXN-100379",
+      "order_id": "ORD-200379",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'FAILED' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100381",
+      "order_id": "ORD-200381",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'PENDING' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100390",
+      "order_id": "ORD-200390",
+      "anomaly_type": "MISSING_ORDER_RECORD",
+      "severity": "HIGH",
+      "detail": "Payment/checkout exists but no internal order record found (customer may have been charged with nothing shipped)."
+    },
+    {
+      "transaction_id": "TXN-100404",
+      "order_id": "ORD-200404",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'PENDING' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100408",
+      "order_id": "ORD-200408",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'FAILED' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100411",
+      "order_id": "ORD-200411",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'PENDING' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100412",
+      "order_id": "ORD-200412",
+      "anomaly_type": "NULL_TIMESTAMP",
+      "severity": "LOW",
+      "detail": "Payment record has a null/missing timestamp."
+    },
+    {
+      "transaction_id": "TXN-100415",
+      "order_id": "ORD-200415",
+      "anomaly_type": "MISSING_ORDER_RECORD",
+      "severity": "HIGH",
+      "detail": "Payment/checkout exists but no internal order record found (customer may have been charged with nothing shipped)."
+    },
+    {
+      "transaction_id": "TXN-100420",
+      "order_id": "ORD-200420",
+      "anomaly_type": "NULL_TIMESTAMP",
+      "severity": "LOW",
+      "detail": "Payment record has a null/missing timestamp."
+    },
+    {
+      "transaction_id": "TXN-100428",
+      "order_id": "ORD-200428",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'FAILED' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100435",
+      "order_id": "ORD-200435",
+      "anomaly_type": "MISSING_ORDER_RECORD",
+      "severity": "HIGH",
+      "detail": "Payment/checkout exists but no internal order record found (customer may have been charged with nothing shipped)."
+    },
+    {
+      "transaction_id": "TXN-100448",
+      "order_id": "ORD-200448",
+      "anomaly_type": "NULL_TIMESTAMP",
+      "severity": "LOW",
+      "detail": "Payment record has a null/missing timestamp."
+    },
+    {
+      "transaction_id": "TXN-100452",
+      "order_id": "ORD-200452",
+      "anomaly_type": "MISSING_ORDER_RECORD",
+      "severity": "HIGH",
+      "detail": "Payment/checkout exists but no internal order record found (customer may have been charged with nothing shipped)."
+    },
+    {
+      "transaction_id": "TXN-100462",
+      "order_id": "ORD-200462",
+      "anomaly_type": "MISSING_ORDER_RECORD",
+      "severity": "HIGH",
+      "detail": "Payment/checkout exists but no internal order record found (customer may have been charged with nothing shipped)."
+    },
+    {
+      "transaction_id": "TXN-100466",
+      "order_id": "ORD-200466",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'FAILED' (revenue leakage risk)."
+    },
+    {
+      "transaction_id": "TXN-100492",
+      "order_id": "ORD-200492",
+      "anomaly_type": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "detail": "Amount mismatch across sources: web=\u20b93499.00, payment=\u20b93499.00, order=\u20b90.00"
+    },
+    {
+      "transaction_id": "TXN-100495",
+      "order_id": "ORD-200495",
+      "anomaly_type": "MISSING_PAYMENT_RECORD",
+      "severity": "HIGH",
+      "detail": "Order checkout logged on frontend but no matching payment gateway record found (possible dropped webhook)."
+    },
+    {
+      "transaction_id": "TXN-100496",
+      "order_id": "ORD-200496",
+      "anomaly_type": "STATUS_MISMATCH",
+      "severity": "MEDIUM",
+      "detail": "Payment succeeded but fulfillment status is 'PENDING' (revenue leakage risk)."
+    }
+  ]
+}
